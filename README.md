@@ -58,6 +58,19 @@ python main.py            # process input_pdfs/ -> output/
 python main.py --force    # reprocess papers already done
 ```
 
+## Streamlit web app
+The repository also includes a Streamlit entry point for Streamlit Community
+Cloud:
+
+```bash
+streamlit run streamlit_app.py
+```
+
+When deploying on Streamlit Community Cloud, set the main file path to
+`streamlit_app.py`. Add `GEMINI_API_KEY` and optionally `GEMINI_MODEL` in the
+app's Streamlit secrets if you want the Gemini fallback tier enabled; without a
+key, uploaded PDFs are still processed by the offline extractor.
+
 If a model name is rejected, list what your key can use:
 ```bash
 python list_models.py

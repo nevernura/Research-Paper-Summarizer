@@ -3,3 +3,4 @@ pypdf>=4.0
 reportlab>=4.0
 graphviz>=0.20
 google-genai>=1.0
+streamlit>=1.58.0

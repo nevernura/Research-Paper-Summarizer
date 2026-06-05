@@ -1,5 +1,7 @@
 # PaperDigest
 
+Link: https://research-paper-summarizerr.streamlit.app
+
 A manual, folder-based tool that turns a folder of research PDFs into one
 copyable **PDF summary per paper**. It mirrors the design we worked out: a fixed
 schema, a cheap-then-Gemini extraction strategy, provenance tags on every field,
